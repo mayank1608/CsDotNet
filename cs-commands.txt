@@ -72,6 +72,12 @@ dotnet add package Microsoft.EntityFrameworkCore.Design
 dotnet add package Microsoft.EntityFrameworkCore.Tools
 dotnet add package System.Configuration.ConfigurationManager
 
+// JWT Bearer Package
+dotnet add package Microsoft.AspNetCore.Authentication.JwtBearer
+
+// Swagger UI Package
+dotnet add package Swashbuckle.AspNetCore
+
 
 Test Package:
 dotnet add package Moq
@@ -108,6 +114,31 @@ dotnet aspnet-codegenerator controller \
   
 // Single line
  dotnet aspnet-codegenerator controller -name ProductsController -async -api -m Product -dc AppDbContext -outDir Controllers
+ 
+// Sometimes old Roslyn assemblies remain cached.
+dotnet nuget locals all --clear
+
+// clean the packages 
+dotnet clean
+
+// remove the packages directories
+rmdir /s /q bin
+rmdir /s /q obj
+
+// re-install/restore packages
+dotnet restore
+
+// listing packages
+dotnet list package --include-transitive
+
+// add packages to packages.txt file
+dotnet list package --include-transitive > packages.txt
+
+// check ef version
+dotnet ef --version
+
+// check dotnet version
+dotnet --version
 
 
 
