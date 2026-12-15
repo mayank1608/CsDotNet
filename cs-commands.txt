@@ -50,8 +50,7 @@ dotnet add HotelBookingDTO package System.Configuration.ConfigurationManager
 
 dotnet add ProductCatalog.API package Swashbuckle.AspNetCore
 
-Run a webAPI 
-dotnet run --launch-profile http
+
 
 
 For console dependency injection/configuration:
@@ -89,7 +88,10 @@ dotnet add package xunit
 dotnet add package xunit.runner.visualstudio
 
 
-
+//Create a new webAPI:
+dotnet new webapi -n EcommDBWebAPI
+//Run a webAPI 
+dotnet run --launch-profile http
 
 
 // auto generate controller using model
@@ -139,6 +141,12 @@ dotnet ef --version
 
 // check dotnet version
 dotnet --version
+
+// run webAPI
+dotnet run --launch-profile http
+
+// run webapi on specific port:
+dotnet run --urls "http://localhost:5000"
 
 
 
