@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "dgSpecHash": "2x2ZS9dj4JE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\40013788\\Downloads\\CsDotNet\\ECommerceMicroservices\\ApiGateway\\ApiGateway.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\40013788\\.nuget\\packages\\microsoft.extensions.apidescription.server\\10.0.0\\microsoft.extensions.apidescription.server.10.0.0.nupkg.sha512",
+    "C:\\Users\\40013788\\.nuget\\packages\\microsoft.openapi\\2.3.0\\microsoft.openapi.2.3.0.nupkg.sha512",
+    "C:\\Users\\40013788\\.nuget\\packages\\swashbuckle.aspnetcore\\10.1.0\\swashbuckle.aspnetcore.10.1.0.nupkg.sha512",
+    "C:\\Users\\40013788\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\10.1.0\\swashbuckle.aspnetcore.swagger.10.1.0.nupkg.sha512",
+    "C:\\Users\\40013788\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\10.1.0\\swashbuckle.aspnetcore.swaggergen.10.1.0.nupkg.sha512",
+    "C:\\Users\\40013788\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\10.1.0\\swashbuckle.aspnetcore.swaggerui.10.1.0.nupkg.sha512",
+    "C:\\Users\\40013788\\.nuget\\packages\\system.io.hashing\\8.0.0\\system.io.hashing.8.0.0.nupkg.sha512",
+    "C:\\Users\\40013788\\.nuget\\packages\\yarp.reverseproxy\\2.3.0\\yarp.reverseproxy.2.3.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "ApiGateway depends on Swashbuckle.AspNetCore (>= 10.0.3) but Swashbuckle.AspNetCore 10.0.3 was not found. Swashbuckle.AspNetCore 10.1.0 was resolved instead.",
+      "projectPath": "C:\\Users\\40013788\\Downloads\\CsDotNet\\ECommerceMicroservices\\ApiGateway\\ApiGateway.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\40013788\\Downloads\\CsDotNet\\ECommerceMicroservices\\ApiGateway\\ApiGateway.csproj",
+      "libraryId": "Swashbuckle.AspNetCore",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.OpenApi' 2.3.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
+      "projectPath": "C:\\Users\\40013788\\Downloads\\CsDotNet\\ECommerceMicroservices\\ApiGateway\\ApiGateway.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\40013788\\Downloads\\CsDotNet\\ECommerceMicroservices\\ApiGateway\\ApiGateway.csproj",
+      "libraryId": "Microsoft.OpenApi",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
